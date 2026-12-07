@@ -1,7 +1,7 @@
 
 ## Finite-Sample Guarantees for Structured Variational Bayes in Hidden Markov Models
 
-*Ongoing work under the guidance of [Prof. Bodhisattva Sen](https://stat.columbia.edu/people/profile/bodhisattva-sen/), Department of Statistics, Columbia University.*
+*Ongoing work under the guidance of [Prof. Bodhisattva Sen](https://sites.stat.columbia.edu/bodhi/), Department of Statistics, Columbia University.*
 
 Mean-field variational inference is computationally convenient, but its independence assumption can poorly represent dependence among latent states in latent-variable models. We study Markov-structured variational approximations to the posterior distribution of the hidden states in Hidden Markov models (HMMs) after integrating out the model parameters, and establish finite-sample bounds on the reverse Kullback-Leibler (KL) divergence in both finite-categorical and Gaussian-emission HMMs.
 
